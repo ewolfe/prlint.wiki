@@ -1,4 +1,4 @@
-This is a sample pull request object that get’s delivered to PRLint. You can read about the pull request object on [GitHub’s docs](https://developer.github.com/v3/pulls/#get-a-single-pull-request).
+This is a sample pull request object that get’s delivered to PRLint. You can read more about the pull request object on [GitHub’s docs](https://developer.github.com/v3/pulls/#get-a-single-pull-request).
 
 ```json
 {
