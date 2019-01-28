@@ -11,4 +11,4 @@ https://github.com/settings/apps/prlint/advanced
 
 https://zeit.co/dashboard/project/prlint
 
-- The status of the current deployment, and list of the most recent deployments
+- The status of the current deployment and list of the most recent deployments
